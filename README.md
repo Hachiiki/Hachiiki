@@ -54,7 +54,7 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🗣 Commented on [#121](https://github.com/Hachiiki/AICSPortal/pull/121#issuecomment-7253658652) in [Hachiiki/AICSPortal](https://github.com/Hachiiki/AICSPortal)
+1. 🎉 Merged PR [#122](https://github.com/Hachiiki/AICSPortal/pull/122) in [Hachiiki/AICSPortal](https://github.com/Hachiiki/AICSPortal)
   <!--END_SECTION:activity-->
   
 
