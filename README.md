@@ -54,7 +54,7 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🗣 Commented on [#125](https://github.com/Hachiiki/AICSPortal/pull/125#issuecomment-7278859323) in [Hachiiki/AICSPortal](https://github.com/Hachiiki/AICSPortal)
+1. 🚀 Published release [v1.0.0](https://github.com/Hachiiki/d6-smart-remote/releases/tag/v1.0.0) in [Hachiiki/d6-smart-remote](https://github.com/Hachiiki/d6-smart-remote)
   <!--END_SECTION:activity-->
   
 
