@@ -54,7 +54,7 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.0.2](https://github.com/Hachiiki/d6-smart-remote/releases/tag/v1.0.2) in [Hachiiki/d6-smart-remote](https://github.com/Hachiiki/d6-smart-remote)
+1. 🚀 Published release [v1.1.2](https://github.com/Hachiiki/d6-smart-remote/releases/tag/v1.1.2) in [Hachiiki/d6-smart-remote](https://github.com/Hachiiki/d6-smart-remote)
   <!--END_SECTION:activity-->
   
 
